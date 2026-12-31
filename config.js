@@ -4,7 +4,7 @@
  * Jika dibiarkan kosong (''), aplikasi otomatis berjalan dalam MODE DEMO.
  */
 window.AMC_CONFIG = {
-  GAS_WEB_APP_URL: '',
+  GAS_WEB_APP_URL: 'https://script.google.com/macros/s/AKfycbyNgvoqrmK5X5Hikx9DyJ3MrjYT7jgRyIjLQMEZjlNKW38vw1L7Bk020NwkEGL6j-gqOg/exec',
   APP_NAME: 'Panjat Sampai ke Puncak',
   ORG_NAME: 'Al Jailani Math Course (AMC)',
   LOGO_PATHS: [
